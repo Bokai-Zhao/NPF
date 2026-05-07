@@ -30,7 +30,7 @@ python setup.py build install
 # test install
 python test.py
 ```
-## Dwonload Data
+## Download Data
 ```bash
 cd ./data
 bash down-10xVisium.sh
@@ -69,7 +69,7 @@ bash down-10xVisium.sh
 └── down-10xVisium.sh
 ```
 
-## Dwonload Weights
+## Download Weights
 for STNet
 ```bash
 cd weights
